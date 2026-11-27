@@ -1,0 +1,6 @@
+.git
+.tsupgrader
+**/node_modules
+**/dist
+backend/target
+sdk-java/target

@@ -1,0 +1,11 @@
+target/
+.idea/
+.vscode/
+*.log
+.env
+/node_modules/
+**/node_modules/
+**/target/
+/sdk-typescript/dist/
+/dashboard/dist/
+/.tsupgrader/
